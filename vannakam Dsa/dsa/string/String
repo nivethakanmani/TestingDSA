@@ -1,0 +1,47 @@
+//String 
+// Arrays of chararcters --> is eesential is a string . a sequence of character treted as single data Structure 
+//Similarties with arrays --> String support indexing , allowing access to specific character eg :HEllo here h start from 0  having length properties  but here length is  a methpd  here we can iteration character by chararater 
+// common String method ->
+        //   includes(value)-->in str contain same charatcter includes(ll) in str hello we have ll return  is true 
+        //   indexOf(value)-->str firstoccrence index of the value return index eg:indexOf(e)-->1 in hello
+        //   split(separartor)   it return the string into array eg "hello world ".split(" ")  ->[hello,world] 
+        //   slice(start, end) for ex:hello slice(1,4)  -->ell
+        //   join()-->opposite to split one array convet into string ["hello",world]-->"hello world"
+        //str.length() -->find a length in string we call as method 
+        //str.charAt(index) 1 pass means e comes 
+        //str.substring(start,end)
+        //str.LowerCase()
+        //str.upperCase()
+        //str.trim()  front and last space trim it
+        //str.replace("a","b")
+        // check prefix -->Str.startWith()
+         //check suffix means -->str.endwith()
+         //str.indexof(x)
+         //str.contains("abc")
+//Advantage of string operation -> excel , user inputs 
+//Common teminologies in string --> subString , subSequence
+                    //   subString -->abcd -->a
+                    //                        ab
+                    //                        abc
+                    //                        abcd
+                    //                        b
+                    //                        bc
+                    //                        bcd
+                    //                        c
+                    //                        cd
+                    //                        d 
+                    //                        here everthing substring 
+
+                    //   subSequence-->abcdefghi 
+                    //                 increase order we take ex: bdegi-->subsequence
+                    //                                            baed->not subsequence
+
+
+//Normal string operation questions 
+//1.reverese a string 
+     // example :hello  output :olleh
+//   2.check if it identical
+//   3.string sorting
+//   4.concatenation 
+//   5.count a charater 
+//   6.removing chararters 

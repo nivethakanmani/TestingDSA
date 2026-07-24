@@ -1,0 +1,29 @@
+Matrix means 2d array 
+-->In real life we can see in chessborad ,newspaper sudoku,tic-tac-toe 
+
+example:
+[1,2,3]
+[4,5,6]
+[7,8,9]
+
+which one row [1,2,3] [4,5,6] [7,8,9]  single =1*N
+which one is coloum [1,4,7][2,5,8][3,6,9]  Single =N*1
+Sequare means 3*3;
+recatangle means 3*4;
+
+real project Boarding gamming ,Image processing Pixel image store as matrices
+and data science
+
+real life programs 
+--->Alogorithm Problem 
+--->Graph
+-->Back Tracking 
+--->DP :LCS
+
+Diagonal traversal: more important 
+we have Leading diagonal \ row=col;[1,5,9]
+secondary diangonal /  row+col=n-1;
+
+
+
+
